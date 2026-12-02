@@ -1,6 +1,6 @@
 cask "assetboard" do
-  version "2026.11.28"
-  sha256 "dbebb803d5185d96ddf75e00d3dc5ef2266a6917c2b4478db764fac0765bb3ef"
+  version "2026.12.2"
+  sha256 "84070366ba5c7082ad8614003515091f035bfdf95aadd73984eea41371dd4a2d"
 
   url "https://assetboard.app/downloads/Assetboard-macOS-arm64-#{version}.dmg"
   name "Assetboard"
