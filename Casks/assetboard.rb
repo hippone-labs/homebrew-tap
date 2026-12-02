@@ -2,7 +2,8 @@ cask "assetboard" do
   version "2026.12.2"
   sha256 "84070366ba5c7082ad8614003515091f035bfdf95aadd73984eea41371dd4a2d"
 
-  url "https://assetboard.app/downloads/Assetboard-macOS-arm64-#{version}.dmg"
+  url "https://github.com/hippone-labs/assetboard/releases/download/v#{version}/Assetboard-macOS-arm64-#{version}.dmg",
+      verified: "github.com/hippone-labs/assetboard/"
   name "Assetboard"
   desc "Local-first board for domains, servers, AI plan quotas, and subscriptions"
   homepage "https://assetboard.app/"
